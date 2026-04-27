@@ -1,0 +1,222 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "Sino Kami",
+    "serve": "Sino Ang Aming Serbisyo",
+    "products": "Mga Produkto",
+    "contact": "Makipag-ugnayan",
+    "whatsapp": "WhatsApp Kami",
+    "poultry": "Frozen Chicken at Poultry",
+    "beef": "Frozen Beef at Karne",
+    "seafood": "Frozen Seafood",
+    "filipino": "Filipino Specialty Products",
+    "dryFood": "Dry Food",
+    "chilled": "Chilled Products"
+  },
+  "hero": {
+    "headline": "Ang Inyong Mapagkakatiwalaang Frozen at Chilled Food Partner sa UAE",
+    "subheadline": "Premium na kalidad ng manok, baka, seafood, at specialty foods — nai-deliver nang maaasahan sa mga negosyo sa buong Emirates.",
+    "cta1": "Tingnan ang Produkto",
+    "cta2": "Makipag-ugnayan"
+  },
+  "stats": {
+    "rating": "5.0 Google Rating",
+    "range": "Malawak na Produkto",
+    "supply": "Maaasahang Supply Chain",
+    "global": "Nagsisilbi sa UAE at Iba Pa"
+  },
+  "about": {
+    "label": "Tungkol sa Amin",
+    "headline": "Itinayo sa Tiwala. Pinapagalaw ng Kalidad.",
+    "body": "Ang Desert Rose General Trading LLC ay isang mapagkakatiwalaang importer at distributor ng premium frozen, chilled, at dry food products, na nakabase sa Ajman, UAE. Sa aming curated na seleksyon ng manok, baka, seafood, Filipino specialty products, at marami pa, nagsisilbi kami sa mga restaurant, retailer, at food business.",
+    "cta": "Alamin Pa"
+  },
+  "categories": {
+    "label": "Mga Produkto Namin",
+    "headline": "Ano ang Aming Inisusuplay",
+    "viewProducts": "Tingnan ang Produkto",
+    "poultry": { "name": "Frozen Poultry", "desc": "Chicken cuts, buong manok, wings, breast" },
+    "beef": { "name": "Frozen Beef at Karne", "desc": "Baka, tupa, specialty cuts" },
+    "seafood": { "name": "Frozen Seafood", "desc": "Hipon, isda, mixed seafood" },
+    "filipino": { "name": "Filipino Specialty", "desc": "Bulalo, longanisa, imported Filipino favorites" },
+    "dryFood": { "name": "Dry Food", "desc": "Bigas, harina, de-lata, pantry staples" },
+    "chilled": { "name": "Chilled Products", "desc": "Fresh chilled items, dairy-adjacent" }
+  },
+  "whyUs": {
+    "label": "Bakit Desert Rose",
+    "headline": "Bakit Kami ang Piliin",
+    "quality": { "title": "Verified Quality Products", "desc": "Ang bawat produkto ay nakakatugon sa mahigpit na quality standards." },
+    "pricing": { "title": "Pinakamahusay na Presyo", "desc": "Competitive wholesale pricing na tumutulong sa inyong margins." },
+    "team": { "title": "Friendly na Team", "desc": "Isang responsive team na tinatrato ang inyong negosyo bilang partner." },
+    "supply": { "title": "Maaasahan at Tiyempong Supply", "desc": "Consistent availability at on-time delivery na mapagkakatiwalaan." }
+  },
+  "serve": {
+    "label": "Sino ang Serbisyo",
+    "headline": "Pinagkakatiwalaan ng mga Negosyo sa UAE",
+    "restaurants": "Restaurants at Cafes",
+    "hotels": "Hotels at Catering",
+    "supermarkets": "Supermarkets at Retailers",
+    "asian": "Filipino at Asian Community Stores",
+    "processing": "Food Processing Companies"
+  },
+  "testimonials": {
+    "label": "Mga Testimonya",
+    "headline": "Ano ang Sabi ng Aming Kliyente",
+    "reviews": [
+      { "name": "Nana Yeboah Arthur", "text": "Ang Desert Rose ay may pinakamahusay na kalidad ng produkto. Napakafriendly ng staff at competitive ang presyo.", "rating": 5 },
+      { "name": "John Varghese", "text": "Mahusay na supplier na may malawak na range ng frozen at chilled products. Napakareliable at laging on-time.", "rating": 5 },
+      { "name": "Jojith Jose", "text": "Pinakamahusay na lugar para bumili ng frozen food sa Ajman. Lahat meron sila mula manok hanggang Filipino specialty.", "rating": 5 }
+    ]
+  },
+  "ctaBanner": {
+    "headline": "Handa na bang Mag-order o Mag-inquire?",
+    "whatsapp": "WhatsApp Kami",
+    "call": "Tumawag Ngayon"
+  },
+  "aboutPage": {
+    "heroHeadline": "Sino Kami",
+    "heroSub": "Ang Inyong Maaasahang Cold Chain Partner sa UAE",
+    "storyLabel": "Ang Aming Kuwento",
+    "storyHeadline": "Isang Pamana ng Kalidad at Tiwala",
+    "storyP1": "Ang Desert Rose General Trading LLC ay itinatag na may malinaw na misyon: magsuplay sa food industry ng UAE ng pinakamataas na kalidad ng frozen, chilled, at dry food products. Nakabase sa Al Jerf Industrial area ng Ajman, lumago kami mula sa isang maliit na distribution operation tungo sa isa sa pinaka-mapagkakatiwalaang food trading companies sa rehiyon.",
+    "storyP2": "Ang aming portfolio ay sumasaklaw sa premium frozen poultry, beef, seafood, Filipino specialty products, dry goods, at chilled items — na galing sa verified suppliers worldwide at naka-store sa state-of-the-art cold chain facilities.",
+    "storyP3": "Ang nagpapaiba sa amin ay ang aming commitment sa partnership. Hindi lang kami nagsu-supply ng produkto — nagtatayo kami ng relasyon. Ang aming experienced team ay nagtatrabahong malapit sa restaurants, supermarkets, hotels, at food retailers.",
+    "valuesLabel": "Mga Valores Namin",
+    "valuesHeadline": "Ano ang Nagtutulak sa Amin Araw-araw",
+    "quality": { "title": "Kalidad Muna", "desc": "Hindi kami nagko-kompromiso sa kalidad ng aming produkto." },
+    "reliability": { "title": "Di-natitinag na Reliability", "desc": "Kapag nangako kami, tinutupad namin. On-time delivery palagi." },
+    "partnership": { "title": "Tunay na Partnership", "desc": "Namumuhunan kami sa pag-unawa sa inyong negosyo." },
+    "teamLabel": "Pamunuan",
+    "teamHeadline": "Propesyonal at May Karanasang Management",
+    "teamDesc": "Ang Desert Rose ay pinangungunahan ng isang team ng mga seasoned professionals na may dekadang karanasan sa food trading at distribution industry.",
+    "locationLabel": "Lokasyon",
+    "locationHeadline": "Bisitahin Kami sa Ajman",
+    "address": "China Mall, Al Jerf Industrial 1, Ajman, UAE",
+    "phone": "+971 6 744 8343",
+    "hours": "Lunes – Sabado, 8:00 AM – 6:00 PM"
+  },
+  "servePage": {
+    "heroHeadline": "Sino ang Serbisyo",
+    "heroSub": "Nagbibigay-lakas sa mga Food Business sa Emirates",
+    "label": "Mga Kliyente",
+    "headline": "Mga Industriyang Kinakasama Namin",
+    "segments": [
+      { "title": "Restaurants at Food Service", "desc": "Nagsusuplay kami ng premium frozen at chilled ingredients para sa inyong kusina." },
+      { "title": "Supermarkets at Hypermarkets", "desc": "Punuin ang inyong mga shelf ng aming malawak na range ng food products." },
+      { "title": "Hotels at Catering Companies", "desc": "Premium ingredients para sa premium hospitality, na may reliability na kailangan ng malalaking operasyon." },
+      { "title": "Specialty Food Retailers", "desc": "Para sa Filipino, Chinese, at Asian community na may authentic specialty products." },
+      { "title": "Food Processors at Manufacturers", "desc": "Bulk raw materials at specialty ingredients para sa food manufacturing operations." }
+    ],
+    "ctaLabel": "Magsimula ng Partnership",
+    "ctaHeadline": "Magtulungan Tayo",
+    "ctaBody": "Handa kaming talakayin kung paano makakatulong ang Desert Rose sa inyong negosyo.",
+    "ctaButton": "Makipag-ugnayan"
+  },
+  "productsPage": {
+    "heroHeadline": "Mga Produkto",
+    "heroSub": "Premium Frozen, Chilled at Dry Food Products",
+    "label": "Mga Kategorya",
+    "headline": "I-explore ang Aming Range",
+    "viewCategory": "Tingnan ang Produkto",
+    "requestQuote": "Humingi ng Quote",
+    "inquire": "Mag-inquire Ngayon",
+    "backToProducts": "Bumalik sa Produkto",
+    "ctaHeadline": "Kailangan ng Custom Quote?",
+    "ctaBody": "Makipag-ugnayan sa amin at ihahanda ng aming team ang tailored quotation para sa inyong negosyo.",
+    "ctaButton": "Humingi ng Quote"
+  },
+  "contactPage": {
+    "heroHeadline": "Makipag-ugnayan",
+    "heroSub": "Magsimula ng Usapan",
+    "formLabel": "Magpadala ng Mensahe",
+    "formHeadline": "Makipag-ugnayan",
+    "name": "Buong Pangalan",
+    "company": "Pangalan ng Kumpanya",
+    "phone": "Numero ng Telepono",
+    "email": "Email Address",
+    "message": "Ang Inyong Mensahe",
+    "langPref": "Preferred na Wika",
+    "submit": "Ipadala ang Mensahe",
+    "infoLabel": "Contact Information",
+    "infoHeadline": "Direktang Makipag-ugnayan",
+    "address": "China Mall, Al Jerf Industrial 1, Ajman, UAE",
+    "phoneNum": "+971 6 744 8343",
+    "hours": "Lunes – Sabado, 8:00 AM – 6:00 PM",
+    "whatsapp": "Chat sa WhatsApp",
+    "mapTitle": "Hanapin Kami sa Mapa"
+  },
+  "footer": {
+    "desc": "Mapagkakatiwalaang importer at distributor ng premium frozen, chilled, at dry food products sa UAE.",
+    "quickLinks": "Quick Links",
+    "products": "Mga Produkto",
+    "contactInfo": "Contact Info",
+    "rights": "Lahat ng karapatan ay nakalaan.",
+    "address": "China Mall, Al Jerf Industrial 1, Ajman, UAE"
+  },
+  "productData": {
+    "poultry": {
+      "title": "Frozen Chicken at Poultry",
+      "desc": "Premium quality frozen poultry products.",
+      "items": [
+        { "name": "Buong Manok", "desc": "Premium grade whole chicken" },
+        { "name": "Chicken Breast", "desc": "Boneless, skinless chicken breast fillets" },
+        { "name": "Chicken Wings", "desc": "Party-ready chicken wings" },
+        { "name": "Chicken Thighs", "desc": "Bone-in o boneless thighs" },
+        { "name": "Boneless Cuts", "desc": "Precision-cut boneless portions" },
+        { "name": "Marinated Chicken", "desc": "Pre-marinated chicken sa iba't ibang lasa" }
+      ]
+    },
+    "beef": {
+      "title": "Frozen Beef at Karne",
+      "desc": "High-quality frozen beef at meat cuts.",
+      "items": [
+        { "name": "Beef Cuts", "desc": "Premium beef cuts" },
+        { "name": "Lamb Cuts", "desc": "Quality lamb selections" },
+        { "name": "Burger Patties", "desc": "Restaurant-grade burger patties" },
+        { "name": "Specialty Meat", "desc": "Curated selection ng specialty meats" }
+      ]
+    },
+    "seafood": {
+      "title": "Frozen Seafood",
+      "desc": "Fresh-frozen seafood products.",
+      "items": [
+        { "name": "Hipon", "desc": "Wild-caught at farm-raised shrimp" },
+        { "name": "Mixed Seafood", "desc": "Seafood medley packs" },
+        { "name": "Fish Fillets", "desc": "Boneless fish fillets" },
+        { "name": "Salmon", "desc": "Premium frozen salmon" },
+        { "name": "Crab", "desc": "Frozen crab products" }
+      ]
+    },
+    "filipino": {
+      "title": "Filipino Specialty Products",
+      "desc": "Authentic Filipino food products.",
+      "items": [
+        { "name": "Bulalo", "desc": "Traditional Filipino beef shank at marrow bones" },
+        { "name": "Longanisa", "desc": "Sweet at savory Filipino sausage" },
+        { "name": "Tocino", "desc": "Cured sweetened pork" },
+        { "name": "Bangus", "desc": "Milkfish — deboned at marinated" },
+        { "name": "Imported Filipino Brands", "desc": "Popular Filipino food brands" }
+      ]
+    },
+    "dryFood": {
+      "title": "Dry Food",
+      "desc": "Essential pantry staples at dry goods.",
+      "items": [
+        { "name": "Bigas", "desc": "Premium rice varieties" },
+        { "name": "Harina", "desc": "All-purpose at specialty flour" },
+        { "name": "De-lata", "desc": "Canned goods" },
+        { "name": "Condiments", "desc": "Sauces at seasonings" },
+        { "name": "Noodles", "desc": "Asian noodles at pasta" }
+      ]
+    },
+    "chilled": {
+      "title": "Chilled Products",
+      "desc": "Fresh chilled products.",
+      "items": [
+        { "name": "Chilled Chicken", "desc": "Never-frozen fresh chicken" },
+        { "name": "Dairy", "desc": "Cheese, butter, cream" },
+        { "name": "Fresh Cuts", "desc": "Fresh meat at poultry cuts" }
+      ]
+    }
+  }
+}

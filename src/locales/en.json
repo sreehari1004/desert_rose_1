@@ -1,0 +1,279 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "Who We Are",
+    "serve": "Who We Serve",
+    "products": "Products",
+    "contact": "Contact Us",
+    "whatsapp": "WhatsApp Us",
+    "poultry": "Frozen Chicken & Poultry",
+    "beef": "Frozen Beef & Meat",
+    "seafood": "Frozen Seafood",
+    "filipino": "Filipino Specialty Products",
+    "dryFood": "Dry Food",
+    "chilled": "Chilled Products"
+  },
+  "hero": {
+    "headline": "Your Trusted Frozen & Chilled Food Partner in the UAE",
+    "subheadline": "Premium quality chicken, beef, seafood, and specialty foods — delivered reliably to businesses across the Emirates.",
+    "cta1": "Explore Products",
+    "cta2": "Contact Us"
+  },
+  "stats": {
+    "rating": "5.0 Google Rating",
+    "range": "Wide Product Range",
+    "supply": "Reliable Supply Chain",
+    "global": "Serving UAE & Beyond"
+  },
+  "about": {
+    "label": "About Us",
+    "headline": "Built on Trust. Driven by Quality.",
+    "body": "Desert Rose General Trading LLC is a trusted importer and distributor of premium frozen, chilled, and dry food products, headquartered in Ajman, UAE. With a curated selection spanning chicken, beef, seafood, Filipino specialty products, and more, we serve restaurants, retailers, and food businesses who demand consistency and value.",
+    "cta": "Learn More About Us"
+  },
+  "categories": {
+    "label": "Our Products",
+    "headline": "What We Supply",
+    "viewProducts": "View Products",
+    "poultry": {
+      "name": "Frozen Poultry",
+      "desc": "Chicken cuts, whole chicken, wings, breast"
+    },
+    "beef": {
+      "name": "Frozen Beef & Meat",
+      "desc": "Beef, lamb, specialty cuts"
+    },
+    "seafood": {
+      "name": "Frozen Seafood",
+      "desc": "Shrimp, fish, mixed seafood"
+    },
+    "filipino": {
+      "name": "Filipino Specialty",
+      "desc": "Bulalo, longanisa, imported Filipino favorites"
+    },
+    "dryFood": {
+      "name": "Dry Food",
+      "desc": "Rice, flour, canned goods, pantry staples"
+    },
+    "chilled": {
+      "name": "Chilled Products",
+      "desc": "Fresh chilled items, dairy-adjacent"
+    }
+  },
+  "whyUs": {
+    "label": "Why Desert Rose",
+    "headline": "Why Choose Us",
+    "quality": {
+      "title": "Verified Quality Products",
+      "desc": "Every product meets strict quality standards before reaching your business."
+    },
+    "pricing": {
+      "title": "Best-in-Market Pricing",
+      "desc": "Competitive wholesale pricing that helps your margins grow."
+    },
+    "team": {
+      "title": "Customer-Friendly Team",
+      "desc": "A responsive team that treats your business like a partner."
+    },
+    "supply": {
+      "title": "Reliable & Timely Supply",
+      "desc": "Consistent availability and on-time delivery you can depend on."
+    }
+  },
+  "serve": {
+    "label": "Who We Serve",
+    "headline": "Trusted by Businesses Across the UAE",
+    "restaurants": "Restaurants & Cafes",
+    "hotels": "Hotels & Catering",
+    "supermarkets": "Supermarkets & Retailers",
+    "asian": "Filipino & Asian Community Stores",
+    "processing": "Food Processing Companies"
+  },
+  "testimonials": {
+    "label": "Testimonials",
+    "headline": "What Our Clients Say",
+    "reviews": [
+      {
+        "name": "Nana Yeboah Arthur",
+        "text": "Desert Rose General Trading has the best quality products. Their staff is very friendly and the prices are really competitive. Highly recommend for any food business.",
+        "rating": 5
+      },
+      {
+        "name": "John Varghese",
+        "text": "Excellent supplier with a wide range of frozen and chilled products. They are very reliable and always deliver on time. Great customer service.",
+        "rating": 5
+      },
+      {
+        "name": "Jojith Jose",
+        "text": "Best place to buy frozen food products in Ajman. They have everything from chicken and beef to Filipino specialty items. Very trustworthy company.",
+        "rating": 5
+      }
+    ]
+  },
+  "ctaBanner": {
+    "headline": "Ready to Place an Order or Make an Enquiry?",
+    "whatsapp": "WhatsApp Us",
+    "call": "Call Now"
+  },
+  "aboutPage": {
+    "heroHeadline": "Who We Are",
+    "heroSub": "Your Reliable Cold Chain Partner in the UAE",
+    "storyLabel": "Our Story",
+    "storyHeadline": "A Legacy of Quality & Trust",
+    "storyP1": "Desert Rose General Trading LLC was founded with a clear mission: to supply the UAE's food industry with the highest quality frozen, chilled, and dry food products at competitive prices. Based in Ajman's Al Jerf Industrial area, we've grown from a small distribution operation into one of the region's most trusted food trading companies.",
+    "storyP2": "Our portfolio spans premium frozen poultry, beef, seafood, Filipino specialty products, dry goods, and chilled items — sourced from verified suppliers worldwide and stored in state-of-the-art cold chain facilities. Every product we deliver meets rigorous quality standards, ensuring your business receives only the best.",
+    "storyP3": "What sets us apart is our commitment to partnership. We don't just supply products — we build relationships. Our experienced team works closely with restaurants, supermarkets, hotels, and food retailers to understand their needs and deliver tailored solutions that drive their success.",
+    "valuesLabel": "Our Values",
+    "valuesHeadline": "What Drives Us Every Day",
+    "quality": { "title": "Quality First", "desc": "We never compromise on the quality of our products. Every item in our catalog is sourced from trusted suppliers and stored under optimal conditions to ensure freshness and safety." },
+    "reliability": { "title": "Unwavering Reliability", "desc": "When we make a commitment, we keep it. Our logistics and supply chain operations are designed for consistency, ensuring your orders arrive on time, every time." },
+    "partnership": { "title": "True Partnership", "desc": "We invest in understanding your business. From flexible order quantities to tailored product recommendations, we're a partner who grows alongside you." },
+    "teamLabel": "Our Leadership",
+    "teamHeadline": "Professional & Experienced Management",
+    "teamDesc": "Desert Rose is led by a team of seasoned professionals with decades of combined experience in the food trading and distribution industry. Our management team brings deep expertise in supply chain operations, quality assurance, and customer relationship management — ensuring every aspect of our business operates at the highest standard.",
+    "locationLabel": "Our Location",
+    "locationHeadline": "Visit Us in Ajman",
+    "address": "China Mall, Al Jerf Industrial 1, Ajman, United Arab Emirates",
+    "phone": "+971 6 744 8343",
+    "hours": "Monday – Saturday, 8:00 AM – 6:00 PM"
+  },
+  "servePage": {
+    "heroHeadline": "Who We Serve",
+    "heroSub": "Empowering Food Businesses Across the Emirates",
+    "label": "Our Clients",
+    "headline": "Industries We Partner With",
+    "segments": [
+      {
+        "title": "Restaurants & Food Service",
+        "desc": "From independent cafes to large-scale restaurant chains, we supply the premium frozen and chilled ingredients that keep your kitchen running smoothly. Consistent quality, reliable deliveries, and competitive pricing tailored to food service needs."
+      },
+      {
+        "title": "Supermarkets & Hypermarkets",
+        "desc": "Stock your shelves with our extensive range of frozen, chilled, and dry food products. We offer bulk supply arrangements with flexible delivery schedules that match your retail demands."
+      },
+      {
+        "title": "Hotels & Catering Companies",
+        "desc": "Premium ingredients for premium hospitality. Our range covers everything from gourmet seafood selections to everyday kitchen staples, delivered with the reliability that large-scale catering operations require."
+      },
+      {
+        "title": "Specialty Food Retailers",
+        "desc": "Serving the Filipino, Chinese, and broader Asian community with authentic specialty products. From imported brands to traditional favorites like bulalo, longanisa, and bangus — we connect communities with the flavors of home."
+      },
+      {
+        "title": "Food Processors & Manufacturers",
+        "desc": "Bulk raw materials and specialty ingredients for food manufacturing operations. We provide consistent supply chains with quality certifications that meet industrial processing requirements."
+      }
+    ],
+    "ctaLabel": "Start a Partnership",
+    "ctaHeadline": "Let's Work Together",
+    "ctaBody": "Whether you need a reliable supplier for your restaurant, retail store, or food processing facility — we're ready to discuss how Desert Rose can serve your business.",
+    "ctaButton": "Get in Touch"
+  },
+  "productsPage": {
+    "heroHeadline": "Our Products",
+    "heroSub": "Premium Frozen, Chilled & Dry Food Products",
+    "label": "Product Categories",
+    "headline": "Explore Our Range",
+    "viewCategory": "View Products",
+    "requestQuote": "Request a Quote",
+    "inquire": "Inquire Now",
+    "backToProducts": "Back to Products",
+    "ctaHeadline": "Need a Custom Quote?",
+    "ctaBody": "Contact us with your requirements and our team will prepare a tailored quotation for your business.",
+    "ctaButton": "Request a Quote"
+  },
+  "contactPage": {
+    "heroHeadline": "Contact Us",
+    "heroSub": "Let's Start a Conversation",
+    "formLabel": "Send Us a Message",
+    "formHeadline": "Get in Touch",
+    "name": "Full Name",
+    "company": "Company Name",
+    "phone": "Phone Number",
+    "email": "Email Address",
+    "message": "Your Message",
+    "langPref": "Preferred Language",
+    "submit": "Send Message",
+    "infoLabel": "Contact Information",
+    "infoHeadline": "Reach Out Directly",
+    "address": "China Mall, Al Jerf Industrial 1, Ajman, UAE",
+    "phoneNum": "+971 6 744 8343",
+    "hours": "Monday – Saturday, 8:00 AM – 6:00 PM",
+    "whatsapp": "Chat on WhatsApp",
+    "mapTitle": "Find Us on the Map"
+  },
+  "footer": {
+    "desc": "Trusted importer and distributor of premium frozen, chilled, and dry food products in the UAE.",
+    "quickLinks": "Quick Links",
+    "products": "Products",
+    "contactInfo": "Contact Info",
+    "rights": "All rights reserved.",
+    "address": "China Mall, Al Jerf Industrial 1, Ajman, UAE"
+  },
+  "productData": {
+    "poultry": {
+      "title": "Frozen Chicken & Poultry",
+      "desc": "Premium quality frozen poultry products sourced from trusted suppliers worldwide.",
+      "items": [
+        { "name": "Whole Chicken", "desc": "Premium grade whole chicken, individually frozen for maximum freshness" },
+        { "name": "Chicken Breast", "desc": "Boneless, skinless chicken breast fillets — ideal for restaurants and food service" },
+        { "name": "Chicken Wings", "desc": "Party-ready chicken wings, perfect for grilling, frying, or baking" },
+        { "name": "Chicken Thighs", "desc": "Juicy bone-in or boneless thighs for versatile culinary applications" },
+        { "name": "Boneless Cuts", "desc": "Precision-cut boneless portions for easy preparation and consistent portioning" },
+        { "name": "Marinated Chicken", "desc": "Pre-marinated chicken in various flavors — ready to cook for maximum convenience" }
+      ]
+    },
+    "beef": {
+      "title": "Frozen Beef & Meat",
+      "desc": "High-quality frozen beef and meat cuts for professional kitchens and retailers.",
+      "items": [
+        { "name": "Beef Cuts", "desc": "Premium beef cuts including tenderloin, ribeye, striploin, and more" },
+        { "name": "Lamb Cuts", "desc": "Quality lamb selections — chops, legs, shoulders, and specialty cuts" },
+        { "name": "Burger Patties", "desc": "Restaurant-grade burger patties in various sizes and blends" },
+        { "name": "Specialty Meat", "desc": "Curated selection of specialty meats for diverse culinary needs" }
+      ]
+    },
+    "seafood": {
+      "title": "Frozen Seafood",
+      "desc": "Fresh-frozen seafood products maintaining peak quality and flavor.",
+      "items": [
+        { "name": "Shrimps", "desc": "Wild-caught and farm-raised shrimp in multiple sizes and preparations" },
+        { "name": "Mixed Seafood", "desc": "Seafood medley packs perfect for paella, stir-fry, and mixed dishes" },
+        { "name": "Fish Fillets", "desc": "Boneless fish fillets — tilapia, pangasius, and premium white fish varieties" },
+        { "name": "Salmon", "desc": "Premium frozen salmon fillets and portions, perfect for fine dining" },
+        { "name": "Crab", "desc": "Frozen crab products — whole, legs, and processed crab meat" }
+      ]
+    },
+    "filipino": {
+      "title": "Filipino Specialty Products",
+      "desc": "Authentic Filipino food products — connecting communities with the flavors of home.",
+      "items": [
+        { "name": "Bulalo", "desc": "Traditional Filipino beef shank and marrow bones for hearty soup" },
+        { "name": "Longanisa", "desc": "Sweet and savory Filipino sausage — a breakfast staple" },
+        { "name": "Tocino", "desc": "Cured sweetened pork — perfect for traditional Filipino breakfast" },
+        { "name": "Bangus", "desc": "Milkfish — deboned, marinated, and ready for cooking" },
+        { "name": "Imported Filipino Brands", "desc": "Popular Filipino food brands and imported specialty items" }
+      ]
+    },
+    "dryFood": {
+      "title": "Dry Food",
+      "desc": "Essential pantry staples and dry goods for food businesses of all sizes.",
+      "items": [
+        { "name": "Rice", "desc": "Premium rice varieties — jasmine, basmati, and specialty grains" },
+        { "name": "Flour", "desc": "All-purpose, bread flour, and specialty flour products" },
+        { "name": "Canned Goods", "desc": "Canned vegetables, fruits, sauces, and ready-to-use products" },
+        { "name": "Condiments", "desc": "Sauces, seasonings, oils, and flavor enhancers for every cuisine" },
+        { "name": "Noodles", "desc": "Asian noodles, pasta, and instant noodle varieties" }
+      ]
+    },
+    "chilled": {
+      "title": "Chilled Products",
+      "desc": "Fresh chilled products maintained at optimal temperatures throughout the supply chain.",
+      "items": [
+        { "name": "Chilled Chicken", "desc": "Never-frozen fresh chicken — premium quality for immediate use" },
+        { "name": "Dairy", "desc": "Cheese, butter, cream, and dairy products from trusted brands" },
+        { "name": "Fresh Cuts", "desc": "Fresh meat and poultry cuts — chilled for maximum freshness and flavor" }
+      ]
+    }
+  }
+}

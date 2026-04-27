@@ -1,0 +1,222 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "serve": "服务对象",
+    "products": "产品中心",
+    "contact": "联系我们",
+    "whatsapp": "WhatsApp 联系",
+    "poultry": "冷冻鸡肉及禽类",
+    "beef": "冷冻牛肉及肉类",
+    "seafood": "冷冻海鲜",
+    "filipino": "菲律宾特色食品",
+    "dryFood": "干货食品",
+    "chilled": "冷藏产品"
+  },
+  "hero": {
+    "headline": "您在阿联酋值得信赖的冷冻与冷藏食品合作伙伴",
+    "subheadline": "优质鸡肉、牛肉、海鲜及特色食品 — 为阿联酋各地企业提供可靠供应。",
+    "cta1": "浏览产品",
+    "cta2": "联系我们"
+  },
+  "stats": {
+    "rating": "5.0 谷歌评分",
+    "range": "产品种类丰富",
+    "supply": "可靠的供应链",
+    "global": "服务阿联酋及全球"
+  },
+  "about": {
+    "label": "关于我们",
+    "headline": "建立在信任之上，以品质驱动。",
+    "body": "Desert Rose General Trading LLC 是一家值得信赖的优质冷冻、冷藏和干货食品进口商和分销商，总部位于阿联酋阿治曼。我们精选的产品涵盖鸡肉、牛肉、海鲜、菲律宾特色产品等，服务于餐厅、零售商和食品企业。",
+    "cta": "了解更多"
+  },
+  "categories": {
+    "label": "我们的产品",
+    "headline": "产品供应",
+    "viewProducts": "查看产品",
+    "poultry": { "name": "冷冻禽类", "desc": "鸡肉切块、整鸡、鸡翅、鸡胸" },
+    "beef": { "name": "冷冻牛肉及肉类", "desc": "牛肉、羊肉、特色切块" },
+    "seafood": { "name": "冷冻海鲜", "desc": "虾、鱼、混合海鲜" },
+    "filipino": { "name": "菲律宾特色", "desc": "牛骨髓汤、香肠、菲律宾进口食品" },
+    "dryFood": { "name": "干货食品", "desc": "大米、面粉、罐头食品、厨房必需品" },
+    "chilled": { "name": "冷藏产品", "desc": "新鲜冷藏食品、乳制品相关" }
+  },
+  "whyUs": {
+    "label": "为什么选择我们",
+    "headline": "为什么选择 Desert Rose",
+    "quality": { "title": "品质保证", "desc": "每件产品在到达您的企业之前都经过严格的质量标准检验。" },
+    "pricing": { "title": "市场最优价格", "desc": "具有竞争力的批发价格，帮助提升您的利润空间。" },
+    "team": { "title": "友善的客户服务", "desc": "响应迅速的团队，将您的业务视为合作伙伴。" },
+    "supply": { "title": "可靠及时供应", "desc": "稳定的供应能力和准时交付，值得您的信赖。" }
+  },
+  "serve": {
+    "label": "服务对象",
+    "headline": "受阿联酋各行业企业信赖",
+    "restaurants": "餐厅及咖啡厅",
+    "hotels": "酒店及餐饮服务",
+    "supermarkets": "超市及零售商",
+    "asian": "菲律宾及亚洲社区商店",
+    "processing": "食品加工企业"
+  },
+  "testimonials": {
+    "label": "客户评价",
+    "headline": "客户如是说",
+    "reviews": [
+      { "name": "Nana Yeboah Arthur", "text": "Desert Rose 拥有最优质的产品。员工非常友好，价格也很有竞争力。", "rating": 5 },
+      { "name": "John Varghese", "text": "优秀的供应商，冷冻和冷藏产品种类丰富。非常可靠，总是按时交付。", "rating": 5 },
+      { "name": "Jojith Jose", "text": "阿治曼购买冷冻食品的最佳选择。从鸡肉到菲律宾特色产品，应有尽有。", "rating": 5 }
+    ]
+  },
+  "ctaBanner": {
+    "headline": "准备下单或咨询？",
+    "whatsapp": "WhatsApp 联系",
+    "call": "立即致电"
+  },
+  "aboutPage": {
+    "heroHeadline": "关于我们",
+    "heroSub": "您在阿联酋可靠的冷链合作伙伴",
+    "storyLabel": "我们的故事",
+    "storyHeadline": "品质与信任的传承",
+    "storyP1": "Desert Rose General Trading LLC 成立的使命明确：为阿联酋食品行业提供最高品质的冷冻、冷藏和干货食品。我们位于阿治曼 Al Jerf 工业区，已发展成为该地区最值得信赖的食品贸易公司之一。",
+    "storyP2": "我们的产品组合涵盖优质冷冻禽类、牛肉、海鲜、菲律宾特色产品、干货和冷藏食品 — 均来自全球经过验证的供应商，并储存在先进的冷链设施中。",
+    "storyP3": "我们不仅仅是供应产品 — 我们建立关系。我们经验丰富的团队与餐厅、超市、酒店和食品零售商紧密合作，了解他们的需求，提供量身定制的解决方案。",
+    "valuesLabel": "我们的价值观",
+    "valuesHeadline": "每天驱动我们的力量",
+    "quality": { "title": "品质至上", "desc": "我们从不在产品质量上妥协。每件产品都来自可信赖的供应商，在最佳条件下储存。" },
+    "reliability": { "title": "坚定的可靠性", "desc": "我们做出的承诺就会兑现。确保您的订单每次都按时到达。" },
+    "partnership": { "title": "真正的合作伙伴", "desc": "我们致力于了解您的业务，是与您一起成长的合作伙伴。" },
+    "teamLabel": "领导团队",
+    "teamHeadline": "专业且经验丰富的管理层",
+    "teamDesc": "Desert Rose 由一支在食品贸易和分销行业拥有数十年经验的专业团队领导，确保我们业务的各个方面都以最高标准运营。",
+    "locationLabel": "我们的位置",
+    "locationHeadline": "欢迎访问阿治曼",
+    "address": "中国城，Al Jerf 工业区 1，阿治曼，阿联酋",
+    "phone": "+971 6 744 8343",
+    "hours": "周一至周六，上午 8:00 – 下午 6:00"
+  },
+  "servePage": {
+    "heroHeadline": "服务对象",
+    "heroSub": "赋能阿联酋各地食品企业",
+    "label": "我们的客户",
+    "headline": "合作行业",
+    "segments": [
+      { "title": "餐厅及餐饮服务", "desc": "我们提供优质冷冻和冷藏食材，让您的厨房顺畅运转。品质稳定、交付可靠、价格优惠。" },
+      { "title": "超市及大卖场", "desc": "用我们丰富的冷冻、冷藏和干货食品充实您的货架。" },
+      { "title": "酒店及餐饮公司", "desc": "高端酒店的优质食材，以大规模餐饮运营所需的可靠性交付。" },
+      { "title": "特色食品零售商", "desc": "为菲律宾、中国及亚洲社区提供正宗特色产品和传统美食。" },
+      { "title": "食品加工及制造商", "desc": "为食品制造商提供大宗原材料和特色食材，附带质量认证。" }
+    ],
+    "ctaLabel": "开始合作",
+    "ctaHeadline": "让我们携手合作",
+    "ctaBody": "无论您需要为餐厅、零售店还是食品加工设施寻找可靠的供应商，我们随时准备为您服务。",
+    "ctaButton": "联系我们"
+  },
+  "productsPage": {
+    "heroHeadline": "产品中心",
+    "heroSub": "优质冷冻、冷藏及干货食品",
+    "label": "产品分类",
+    "headline": "探索我们的产品",
+    "viewCategory": "查看产品",
+    "requestQuote": "请求报价",
+    "inquire": "立即咨询",
+    "backToProducts": "返回产品",
+    "ctaHeadline": "需要定制报价？",
+    "ctaBody": "联系我们，我们的团队将为您准备量身定制的报价方案。",
+    "ctaButton": "请求报价"
+  },
+  "contactPage": {
+    "heroHeadline": "联系我们",
+    "heroSub": "开始对话",
+    "formLabel": "发送消息",
+    "formHeadline": "联系我们",
+    "name": "姓名",
+    "company": "公司名称",
+    "phone": "电话号码",
+    "email": "电子邮箱",
+    "message": "您的留言",
+    "langPref": "首选语言",
+    "submit": "发送消息",
+    "infoLabel": "联系信息",
+    "infoHeadline": "直接联系",
+    "address": "中国城，Al Jerf 工业区 1，阿治曼，阿联酋",
+    "phoneNum": "+971 6 744 8343",
+    "hours": "周一至周六，上午 8:00 – 下午 6:00",
+    "whatsapp": "WhatsApp 聊天",
+    "mapTitle": "在地图上找到我们"
+  },
+  "footer": {
+    "desc": "阿联酋值得信赖的优质冷冻、冷藏和干货食品进口商及分销商。",
+    "quickLinks": "快速链接",
+    "products": "产品",
+    "contactInfo": "联系信息",
+    "rights": "版权所有。",
+    "address": "中国城，Al Jerf 工业区 1，阿治曼，阿联酋"
+  },
+  "productData": {
+    "poultry": {
+      "title": "冷冻鸡肉及禽类",
+      "desc": "来自全球可信赖供应商的优质冷冻禽类产品。",
+      "items": [
+        { "name": "整鸡", "desc": "优质整鸡，单独冷冻确保最大新鲜度" },
+        { "name": "鸡胸肉", "desc": "去骨去皮鸡胸肉，适合餐厅和餐饮服务" },
+        { "name": "鸡翅", "desc": "适合烧烤、油炸或烘烤的鸡翅" },
+        { "name": "鸡腿", "desc": "多用途的带骨或去骨鸡腿" },
+        { "name": "去骨切块", "desc": "精确切割的去骨部分" },
+        { "name": "腌制鸡肉", "desc": "多种口味的预腌鸡肉" }
+      ]
+    },
+    "beef": {
+      "title": "冷冻牛肉及肉类",
+      "desc": "高品质冷冻牛肉和肉类切块。",
+      "items": [
+        { "name": "牛肉切块", "desc": "优质牛肉切块，包括里脊、肋眼等" },
+        { "name": "羊肉切块", "desc": "优质羊肉，羊排、羊腿及特色切块" },
+        { "name": "汉堡肉饼", "desc": "餐厅级汉堡肉饼" },
+        { "name": "特色肉类", "desc": "精选特色肉类" }
+      ]
+    },
+    "seafood": {
+      "title": "冷冻海鲜",
+      "desc": "保持最佳品质的鲜冻海鲜产品。",
+      "items": [
+        { "name": "虾", "desc": "野生捕获和养殖虾" },
+        { "name": "混合海鲜", "desc": "海鲜拼盘" },
+        { "name": "鱼片", "desc": "去骨鱼片" },
+        { "name": "三文鱼", "desc": "优质冷冻三文鱼" },
+        { "name": "螃蟹", "desc": "冷冻螃蟹产品" }
+      ]
+    },
+    "filipino": {
+      "title": "菲律宾特色产品",
+      "desc": "正宗菲律宾食品。",
+      "items": [
+        { "name": "牛骨髓汤", "desc": "传统菲律宾牛腱骨和骨髓" },
+        { "name": "菲律宾香肠", "desc": "甜咸口味的菲律宾香肠" },
+        { "name": "甜腌猪肉", "desc": "腌制甜猪肉" },
+        { "name": "虱目鱼", "desc": "去骨、腌制虱目鱼" },
+        { "name": "菲律宾进口品牌", "desc": "热门菲律宾食品品牌" }
+      ]
+    },
+    "dryFood": {
+      "title": "干货食品",
+      "desc": "基本厨房必需品和干货。",
+      "items": [
+        { "name": "大米", "desc": "优质大米品种" },
+        { "name": "面粉", "desc": "通用面粉及特种面粉" },
+        { "name": "罐头食品", "desc": "罐装蔬菜、水果、酱料" },
+        { "name": "调味品", "desc": "酱料、调料及调味剂" },
+        { "name": "面条", "desc": "亚洲面条及方便面" }
+      ]
+    },
+    "chilled": {
+      "title": "冷藏产品",
+      "desc": "保持最佳温度的新鲜冷藏产品。",
+      "items": [
+        { "name": "冷藏鸡肉", "desc": "未经冷冻的新鲜鸡肉" },
+        { "name": "乳制品", "desc": "奶酪、黄油、奶油及乳制品" },
+        { "name": "鲜切肉", "desc": "新鲜肉类和禽类切块" }
+      ]
+    }
+  }
+}

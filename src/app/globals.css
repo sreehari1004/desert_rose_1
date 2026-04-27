@@ -1,0 +1,194 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== GOOGLE FONTS ===== */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ===== BASE LAYER ===== */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply font-body text-neutral-900 bg-neutral-50;
+    font-feature-settings: "cv11", "ss01";
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+
+  ::selection {
+    background-color: rgba(0, 180, 198, 0.2);
+    color: #0A1F3C;
+  }
+}
+
+/* ===== COMPONENT LAYER ===== */
+@layer components {
+  /* Section label — uppercase accent text */
+  .section-label {
+    @apply text-xs font-heading font-semibold uppercase tracking-label text-teal;
+    letter-spacing: 0.18em;
+  }
+
+  /* Section heading */
+  .section-heading {
+    @apply text-3xl md:text-4xl lg:text-[2.75rem] font-heading font-bold text-navy leading-tight tracking-tight;
+  }
+
+  /* Frosted glass card */
+  .frost-card {
+    @apply bg-white/70 backdrop-blur-md border border-white/40 shadow-sm;
+  }
+
+  /* Primary CTA button */
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-7 py-3 bg-teal text-white font-heading font-semibold text-sm
+           rounded-md transition-all duration-300 ease-out
+           hover:bg-teal-dark hover:shadow-lg hover:shadow-teal/20 hover:-translate-y-0.5
+           active:translate-y-0 active:shadow-md;
+  }
+
+  /* Outline CTA button */
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-7 py-3 border-2 border-white text-white font-heading font-semibold text-sm
+           rounded-md transition-all duration-300 ease-out
+           hover:bg-white hover:text-navy hover:-translate-y-0.5
+           active:translate-y-0;
+  }
+
+  /* Outline dark variant */
+  .btn-outline-dark {
+    @apply inline-flex items-center justify-center px-7 py-3 border-2 border-navy text-navy font-heading font-semibold text-sm
+           rounded-md transition-all duration-300 ease-out
+           hover:bg-navy hover:text-white hover:-translate-y-0.5
+           active:translate-y-0;
+  }
+
+  /* Horizontal divider */
+  .section-divider {
+    @apply w-full h-px bg-gradient-to-r from-transparent via-neutral-300 to-transparent;
+  }
+
+  /* Page container */
+  .page-container {
+    @apply max-w-7xl mx-auto px-5 sm:px-8 lg:px-12;
+  }
+}
+
+/* ===== FROST PARTICLE ANIMATION ===== */
+.frost-particles {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.frost-particle {
+  position: absolute;
+  bottom: -20px;
+  width: 4px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  animation: frostRise linear infinite;
+  will-change: transform;
+}
+
+.frost-particle::before {
+  content: '✦';
+  position: absolute;
+  font-size: 8px;
+  color: rgba(255, 255, 255, 0.25);
+  top: -4px;
+  left: -2px;
+}
+
+.frost-particle:nth-child(1) { left: 8%; animation-duration: 14s; animation-delay: 0s; opacity: 0.6; }
+.frost-particle:nth-child(2) { left: 20%; animation-duration: 11s; animation-delay: 2s; opacity: 0.4; }
+.frost-particle:nth-child(3) { left: 35%; animation-duration: 16s; animation-delay: 4s; opacity: 0.5; }
+.frost-particle:nth-child(4) { left: 50%; animation-duration: 13s; animation-delay: 1s; opacity: 0.3; }
+.frost-particle:nth-child(5) { left: 65%; animation-duration: 18s; animation-delay: 3s; opacity: 0.5; }
+.frost-particle:nth-child(6) { left: 78%; animation-duration: 12s; animation-delay: 5s; opacity: 0.4; }
+.frost-particle:nth-child(7) { left: 90%; animation-duration: 15s; animation-delay: 2.5s; opacity: 0.6; }
+.frost-particle:nth-child(8) { left: 15%; animation-duration: 17s; animation-delay: 6s; opacity: 0.3; }
+.frost-particle:nth-child(9) { left: 42%; animation-duration: 10s; animation-delay: 1.5s; opacity: 0.5; }
+.frost-particle:nth-child(10) { left: 72%; animation-duration: 19s; animation-delay: 4.5s; opacity: 0.4; }
+
+@keyframes frostRise {
+  0% {
+    transform: translateY(0) translateX(0) scale(1);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-110vh) translateX(30px) scale(0.5);
+    opacity: 0;
+  }
+}
+
+/* ===== NAVBAR TRANSITIONS ===== */
+.navbar-transparent {
+  background: transparent;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.navbar-solid {
+  background: rgba(10, 31, 60, 0.97);
+  border-bottom: 1px solid rgba(0, 180, 198, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 24px rgba(10, 31, 60, 0.15);
+}
+
+/* ===== SMOOTH SCROLL REVEAL ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== PRODUCT CARD HOVER ===== */
+.product-card {
+  @apply transition-all duration-300 ease-out;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 180, 198, 0.1), 0 4px 12px rgba(10, 31, 60, 0.06);
+  border-color: rgba(0, 180, 198, 0.4);
+}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F8F9FA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CED4DA;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ADB5BD;
+}
